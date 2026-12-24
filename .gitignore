@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+hw4/data/
+hw4/*.pt
+hw4/*.pth
